@@ -1,0 +1,44 @@
+# --- Build outputs ---
+target/
+build/
+out/
+
+# --- IDEs ---
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# VS Code
+.vscode/
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+
+# --- Logs ---
+*.log
+logs/
+*/logs/
+
+# --- Temporary files ---
+*.tmp
+*.swp
+*~
+
+# --- Maven ---
+.mvn/wrapper/maven-wrapper.jar
+**/target/
+
+# --- Gradle ---
+.gradle/
+**/build/
+
+# --- Spring Boot specific ---
+# (already covered by target/build, but just in case)
+**/bin/
